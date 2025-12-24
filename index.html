@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Socket IO Chat App</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+<!--     <script src="/socket.io/socket.io.js"></script>
+    <script>
+      const socket = io();
+
+      socket.on('connect',function(){
+        socket.emit('message', 'Hello server');
+      });
+
+      socket.on('connect',function(){
+        socket.emit('message', 'Hello adam');
+      });
+
+      socket.on('news', function(msg) {
+        alert('News from server: ' + msg.hello);
+      });
+
+    </script> -->
+
+    <!-- Link to CSS file-->
+
+  </head>
+  <body>
+    <div id="message-bar">
+      <p id="notification"></p>
+    </div>
+    <form id="form" class="container">
+      <h2>Send Messages with Socket.io</h2>
+      <input id="input" autocomplete="off" /><br>
+      <textarea
+        rows="5"
+        width="100%"
+        name="message"
+        id="message"
+        placeholder="Enter your message..."
+      ></textarea>
+      <button id="btn">SEND MESSAGE</button>
+    </form>
+  </body>
+</html>

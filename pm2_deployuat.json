@@ -1,0 +1,10 @@
+{
+    "apps" : [{
+      "name"       : "Live",
+      "script"     : "./bin/www",
+      "watch": true,
+      "exec_mode": "cluster"
+
+
+    }]
+}
